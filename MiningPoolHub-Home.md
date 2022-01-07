@@ -1,0 +1,1 @@
+https://github.com/miningpoolhub/php-mpos.wiki.git
