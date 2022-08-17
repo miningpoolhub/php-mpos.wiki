@@ -1,1 +1,1 @@
-http://Ethereum.]miningpoolhub.com:12020/index.php?page=api&action=getuserstatus&api_key=75f0cc6393bd1d26dcf66e62d48a82f036644c168afa52caa13a8a2d90e46084[&getuserhashrate=y]
+http://Ethereum.]miningpoolhub.com/index.php?page=api&action=getuserstatus&api_key=75f0cc6393bd1d26dcf66e62d48a82f036644c168afa52caa13a8a2d90e46084[&getuserhashrate=y]
